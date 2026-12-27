@@ -1,3 +1,8 @@
+---
+name: brand
+description: Use for any UI work to apply the project's brand fonts, colors, surfaces, and tone.
+---
+
 # Brand
 
 ## Fonts
